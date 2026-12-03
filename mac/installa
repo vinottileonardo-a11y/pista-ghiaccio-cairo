@@ -1,0 +1,62 @@
+#!/bin/bash
+# INSTALLA IL SERVIZIO SPOTIFY SUL MAC DELLA CASSA (Cairo On Ice – Leonard Lab)
+# Si lancia UNA volta dal Terminale del Mac, incollando:
+#   curl -fsSL https://vinottileonardo-a11y.github.io/pista-ghiaccio-cairo/mac/installa | bash
+# Mette il servizio in ~/Library/Application Support/PistaSpotify e lo fa partire da solo a ogni accensione.
+# Per toglierlo: bash ~/Library/Application\ Support/PistaSpotify/disinstalla
+set -e
+SITO="${PISTA_SITO:-https://vinottileonardo-a11y.github.io/pista-ghiaccio-cairo}"
+DIR="$HOME/Library/Application Support/PistaSpotify"
+ETICHETTA="it.leonardlab.pistaspotify"
+PLIST="$HOME/Library/LaunchAgents/$ETICHETTA.plist"
+
+echo "== Servizio Spotify per l'app della pista =="
+[ "$(uname)" = "Darwin" ] || { echo "Questo comando va lanciato sul Mac."; exit 1; }
+[ -x /usr/bin/perl ] || { echo "ERRORE: su questo Mac manca perl. Avvisa Leonardo."; exit 1; }
+
+mkdir -p "$DIR" "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
+curl -fsSL "$SITO/mac/servizio.pl" -o "$DIR/servizio.pl"
+/usr/bin/perl -c "$DIR/servizio.pl" >/dev/null 2>&1 || { echo "ERRORE: file scaricato rovinato. Riprova."; exit 1; }
+
+cat > "$DIR/disinstalla" <<FINE
+#!/bin/bash
+launchctl bootout gui/\$(id -u) "$PLIST" 2>/dev/null || true
+rm -f "$PLIST"; rm -rf "$DIR"
+echo "Servizio Spotify tolto."
+FINE
+
+cat > "$PLIST" <<FINE
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>$ETICHETTA</string>
+  <key>ProgramArguments</key>
+  <array><string>/usr/bin/perl</string><string>$DIR/servizio.pl</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>5</integer>
+  <key>StandardErrorPath</key><string>$HOME/Library/Logs/pista_spotify_errori.log</string>
+</dict>
+</plist>
+FINE
+
+launchctl bootout "gui/$(id -u)" "$PLIST" 2>/dev/null || true
+sleep 1
+launchctl bootstrap "gui/$(id -u)" "$PLIST"
+sleep 2
+
+if curl -fsS http://127.0.0.1:8730/ping >/dev/null 2>&1; then
+  echo "OK: servizio acceso (riparte da solo a ogni accensione del Mac)."
+else
+  echo "ERRORE: il servizio non risponde. Manda a Leonardo il file ~/Library/Logs/pista_spotify_errori.log"; exit 1
+fi
+
+echo
+echo "Ora apri Spotify e fai partire una playlist."
+echo "Se compare la domanda \"perl vuole controllare Spotify\" premi OK (serve una volta sola)."
+open -a Spotify 2>/dev/null || echo "(Spotify non trovato: installalo da spotify.com)"
+sleep 4
+curl -fsS http://127.0.0.1:8730/spotify/stato; echo
+echo
+echo "Fatto. Nell'app della pista: pagina Annunci > riquadro Spotify > deve dire \"Spotify sta suonando\"."

@@ -1,0 +1,1050 @@
+[
+ {
+  "id": "pinguino_1",
+  "file": "pinguino_1.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 1, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_2",
+  "file": "pinguino_2.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 2, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_3",
+  "file": "pinguino_3.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 3, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_4",
+  "file": "pinguino_4.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 4, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_5",
+  "file": "pinguino_5.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 5, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_6",
+  "file": "pinguino_6.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 6, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_7",
+  "file": "pinguino_7.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 7, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_8",
+  "file": "pinguino_8.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 8, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_sollecito_1",
+  "file": "pinguino_sollecito_1.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 1... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_sollecito_2",
+  "file": "pinguino_sollecito_2.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 2... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_sollecito_3",
+  "file": "pinguino_sollecito_3.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 3... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_sollecito_4",
+  "file": "pinguino_sollecito_4.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 4... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_sollecito_5",
+  "file": "pinguino_sollecito_5.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 5... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_sollecito_6",
+  "file": "pinguino_sollecito_6.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 6... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_sollecito_7",
+  "file": "pinguino_sollecito_7.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 7... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_sollecito_8",
+  "file": "pinguino_sollecito_8.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 8... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_ultima_1",
+  "file": "pinguino_ultima_1.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 1, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_ultima_2",
+  "file": "pinguino_ultima_2.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 2, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_ultima_3",
+  "file": "pinguino_ultima_3.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 3, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_ultima_4",
+  "file": "pinguino_ultima_4.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 4, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_ultima_5",
+  "file": "pinguino_ultima_5.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 5, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_ultima_6",
+  "file": "pinguino_ultima_6.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 6, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_ultima_7",
+  "file": "pinguino_ultima_7.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 7, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_ultima_8",
+  "file": "pinguino_ultima_8.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 8, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 8
+ },
+ {
+  "id": "turno_num_1",
+  "file": "turno_num_1.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 1!",
+  "numero": 1
+ },
+ {
+  "id": "turno_num_2",
+  "file": "turno_num_2.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 2!",
+  "numero": 2
+ },
+ {
+  "id": "turno_num_3",
+  "file": "turno_num_3.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 3!",
+  "numero": 3
+ },
+ {
+  "id": "turno_num_4",
+  "file": "turno_num_4.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 4!",
+  "numero": 4
+ },
+ {
+  "id": "turno_num_5",
+  "file": "turno_num_5.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 5!",
+  "numero": 5
+ },
+ {
+  "id": "turno_num_6",
+  "file": "turno_num_6.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 6!",
+  "numero": 6
+ },
+ {
+  "id": "turno_num_7",
+  "file": "turno_num_7.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 7!",
+  "numero": 7
+ },
+ {
+  "id": "turno_num_8",
+  "file": "turno_num_8.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 8!",
+  "numero": 8
+ },
+ {
+  "id": "turno_num_9",
+  "file": "turno_num_9.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 9!",
+  "numero": 9
+ },
+ {
+  "id": "turno_num_10",
+  "file": "turno_num_10.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 10!",
+  "numero": 10
+ },
+ {
+  "id": "turno_num_11",
+  "file": "turno_num_11.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 11!",
+  "numero": 11
+ },
+ {
+  "id": "turno_num_12",
+  "file": "turno_num_12.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 12!",
+  "numero": 12
+ },
+ {
+  "id": "turno_num_13",
+  "file": "turno_num_13.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 13!",
+  "numero": 13
+ },
+ {
+  "id": "turno_num_14",
+  "file": "turno_num_14.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 14!",
+  "numero": 14
+ },
+ {
+  "id": "turno_num_15",
+  "file": "turno_num_15.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 15!",
+  "numero": 15
+ },
+ {
+  "id": "turno_num_16",
+  "file": "turno_num_16.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 16!",
+  "numero": 16
+ },
+ {
+  "id": "turno_num_17",
+  "file": "turno_num_17.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 17!",
+  "numero": 17
+ },
+ {
+  "id": "turno_num_18",
+  "file": "turno_num_18.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 18!",
+  "numero": 18
+ },
+ {
+  "id": "turno_num_19",
+  "file": "turno_num_19.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 19!",
+  "numero": 19
+ },
+ {
+  "id": "turno_num_20",
+  "file": "turno_num_20.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 20!",
+  "numero": 20
+ },
+ {
+  "id": "turno_num_21",
+  "file": "turno_num_21.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 21!",
+  "numero": 21
+ },
+ {
+  "id": "turno_num_22",
+  "file": "turno_num_22.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 22!",
+  "numero": 22
+ },
+ {
+  "id": "turno_num_23",
+  "file": "turno_num_23.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 23!",
+  "numero": 23
+ },
+ {
+  "id": "turno_num_24",
+  "file": "turno_num_24.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 24!",
+  "numero": 24
+ },
+ {
+  "id": "turno_num_25",
+  "file": "turno_num_25.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 25!",
+  "numero": 25
+ },
+ {
+  "id": "turno_num_26",
+  "file": "turno_num_26.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 26!",
+  "numero": 26
+ },
+ {
+  "id": "turno_num_27",
+  "file": "turno_num_27.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 27!",
+  "numero": 27
+ },
+ {
+  "id": "turno_num_28",
+  "file": "turno_num_28.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 28!",
+  "numero": 28
+ },
+ {
+  "id": "turno_num_29",
+  "file": "turno_num_29.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 29!",
+  "numero": 29
+ },
+ {
+  "id": "turno_num_30",
+  "file": "turno_num_30.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 30!",
+  "numero": 30
+ },
+ {
+  "id": "turno_num_31",
+  "file": "turno_num_31.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 31!",
+  "numero": 31
+ },
+ {
+  "id": "turno_num_32",
+  "file": "turno_num_32.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 32!",
+  "numero": 32
+ },
+ {
+  "id": "turno_num_33",
+  "file": "turno_num_33.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 33!",
+  "numero": 33
+ },
+ {
+  "id": "turno_num_34",
+  "file": "turno_num_34.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 34!",
+  "numero": 34
+ },
+ {
+  "id": "turno_num_35",
+  "file": "turno_num_35.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 35!",
+  "numero": 35
+ },
+ {
+  "id": "turno_num_36",
+  "file": "turno_num_36.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 36!",
+  "numero": 36
+ },
+ {
+  "id": "turno_num_37",
+  "file": "turno_num_37.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 37!",
+  "numero": 37
+ },
+ {
+  "id": "turno_num_38",
+  "file": "turno_num_38.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 38!",
+  "numero": 38
+ },
+ {
+  "id": "turno_num_39",
+  "file": "turno_num_39.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 39!",
+  "numero": 39
+ },
+ {
+  "id": "turno_num_40",
+  "file": "turno_num_40.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 40!",
+  "numero": 40
+ },
+ {
+  "id": "turno_num_41",
+  "file": "turno_num_41.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 41!",
+  "numero": 41
+ },
+ {
+  "id": "turno_num_42",
+  "file": "turno_num_42.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 42!",
+  "numero": 42
+ },
+ {
+  "id": "turno_num_43",
+  "file": "turno_num_43.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 43!",
+  "numero": 43
+ },
+ {
+  "id": "turno_num_44",
+  "file": "turno_num_44.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 44!",
+  "numero": 44
+ },
+ {
+  "id": "turno_num_45",
+  "file": "turno_num_45.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 45!",
+  "numero": 45
+ },
+ {
+  "id": "turno_num_46",
+  "file": "turno_num_46.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 46!",
+  "numero": 46
+ },
+ {
+  "id": "turno_num_47",
+  "file": "turno_num_47.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 47!",
+  "numero": 47
+ },
+ {
+  "id": "turno_num_48",
+  "file": "turno_num_48.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 48!",
+  "numero": 48
+ },
+ {
+  "id": "turno_num_49",
+  "file": "turno_num_49.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 49!",
+  "numero": 49
+ },
+ {
+  "id": "turno_num_50",
+  "file": "turno_num_50.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 50!",
+  "numero": 50
+ },
+ {
+  "id": "turno_num_51",
+  "file": "turno_num_51.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 51!",
+  "numero": 51
+ },
+ {
+  "id": "turno_num_52",
+  "file": "turno_num_52.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 52!",
+  "numero": 52
+ },
+ {
+  "id": "turno_num_53",
+  "file": "turno_num_53.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 53!",
+  "numero": 53
+ },
+ {
+  "id": "turno_num_54",
+  "file": "turno_num_54.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 54!",
+  "numero": 54
+ },
+ {
+  "id": "turno_num_55",
+  "file": "turno_num_55.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 55!",
+  "numero": 55
+ },
+ {
+  "id": "turno_num_56",
+  "file": "turno_num_56.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 56!",
+  "numero": 56
+ },
+ {
+  "id": "turno_num_57",
+  "file": "turno_num_57.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 57!",
+  "numero": 57
+ },
+ {
+  "id": "turno_num_58",
+  "file": "turno_num_58.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 58!",
+  "numero": 58
+ },
+ {
+  "id": "turno_num_59",
+  "file": "turno_num_59.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 59!",
+  "numero": 59
+ },
+ {
+  "id": "turno_num_60",
+  "file": "turno_num_60.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 60!",
+  "numero": 60
+ },
+ {
+  "id": "turno_num_61",
+  "file": "turno_num_61.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 61!",
+  "numero": 61
+ },
+ {
+  "id": "turno_num_62",
+  "file": "turno_num_62.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 62!",
+  "numero": 62
+ },
+ {
+  "id": "turno_num_63",
+  "file": "turno_num_63.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 63!",
+  "numero": 63
+ },
+ {
+  "id": "turno_num_64",
+  "file": "turno_num_64.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 64!",
+  "numero": 64
+ },
+ {
+  "id": "turno_num_65",
+  "file": "turno_num_65.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 65!",
+  "numero": 65
+ },
+ {
+  "id": "turno_num_66",
+  "file": "turno_num_66.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 66!",
+  "numero": 66
+ },
+ {
+  "id": "turno_num_67",
+  "file": "turno_num_67.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 67!",
+  "numero": 67
+ },
+ {
+  "id": "turno_num_68",
+  "file": "turno_num_68.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 68!",
+  "numero": 68
+ },
+ {
+  "id": "turno_num_69",
+  "file": "turno_num_69.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 69!",
+  "numero": 69
+ },
+ {
+  "id": "turno_num_70",
+  "file": "turno_num_70.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 70!",
+  "numero": 70
+ },
+ {
+  "id": "turno_num_71",
+  "file": "turno_num_71.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 71!",
+  "numero": 71
+ },
+ {
+  "id": "turno_num_72",
+  "file": "turno_num_72.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 72!",
+  "numero": 72
+ },
+ {
+  "id": "turno_num_73",
+  "file": "turno_num_73.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 73!",
+  "numero": 73
+ },
+ {
+  "id": "turno_num_74",
+  "file": "turno_num_74.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 74!",
+  "numero": 74
+ },
+ {
+  "id": "turno_num_75",
+  "file": "turno_num_75.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 75!",
+  "numero": 75
+ },
+ {
+  "id": "turno_num_76",
+  "file": "turno_num_76.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 76!",
+  "numero": 76
+ },
+ {
+  "id": "turno_num_77",
+  "file": "turno_num_77.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 77!",
+  "numero": 77
+ },
+ {
+  "id": "turno_num_78",
+  "file": "turno_num_78.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 78!",
+  "numero": 78
+ },
+ {
+  "id": "turno_num_79",
+  "file": "turno_num_79.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 79!",
+  "numero": 79
+ },
+ {
+  "id": "turno_num_80",
+  "file": "turno_num_80.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 80!",
+  "numero": 80
+ },
+ {
+  "id": "turno_num_81",
+  "file": "turno_num_81.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 81!",
+  "numero": 81
+ },
+ {
+  "id": "turno_num_82",
+  "file": "turno_num_82.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 82!",
+  "numero": 82
+ },
+ {
+  "id": "turno_num_83",
+  "file": "turno_num_83.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 83!",
+  "numero": 83
+ },
+ {
+  "id": "turno_num_84",
+  "file": "turno_num_84.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 84!",
+  "numero": 84
+ },
+ {
+  "id": "turno_num_85",
+  "file": "turno_num_85.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 85!",
+  "numero": 85
+ },
+ {
+  "id": "turno_num_86",
+  "file": "turno_num_86.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 86!",
+  "numero": 86
+ },
+ {
+  "id": "turno_num_87",
+  "file": "turno_num_87.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 87!",
+  "numero": 87
+ },
+ {
+  "id": "turno_num_88",
+  "file": "turno_num_88.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 88!",
+  "numero": 88
+ },
+ {
+  "id": "turno_num_89",
+  "file": "turno_num_89.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 89!",
+  "numero": 89
+ },
+ {
+  "id": "turno_num_90",
+  "file": "turno_num_90.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 90!",
+  "numero": 90
+ },
+ {
+  "id": "turno_num_91",
+  "file": "turno_num_91.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 91!",
+  "numero": 91
+ },
+ {
+  "id": "turno_num_92",
+  "file": "turno_num_92.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 92!",
+  "numero": 92
+ },
+ {
+  "id": "turno_num_93",
+  "file": "turno_num_93.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 93!",
+  "numero": 93
+ },
+ {
+  "id": "turno_num_94",
+  "file": "turno_num_94.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 94!",
+  "numero": 94
+ },
+ {
+  "id": "turno_num_95",
+  "file": "turno_num_95.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 95!",
+  "numero": 95
+ },
+ {
+  "id": "turno_num_96",
+  "file": "turno_num_96.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 96!",
+  "numero": 96
+ },
+ {
+  "id": "turno_num_97",
+  "file": "turno_num_97.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 97!",
+  "numero": 97
+ },
+ {
+  "id": "turno_num_98",
+  "file": "turno_num_98.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 98!",
+  "numero": 98
+ },
+ {
+  "id": "turno_num_99",
+  "file": "turno_num_99.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 99!",
+  "numero": 99
+ },
+ {
+  "id": "turno_num_100",
+  "file": "turno_num_100.mp3",
+  "categoria": "turni_numeri",
+  "testo": "Attenzione, numero 100!",
+  "numero": 100
+ },
+ {
+  "id": "benvenuto",
+  "file": "benvenuto.mp3",
+  "categoria": "annunci",
+  "testo": "Benvenuti a Cairo On Ice, in piazza della Vittoria! Pattini ai piedi, sorriso stampato in faccia e... buon divertimento a tutti!"
+ },
+ {
+  "id": "apertura",
+  "file": "apertura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è aperta! Si parte: tutti sul ghiaccio!"
+ },
+ {
+  "id": "chiusura_15min",
+  "file": "chiusura_15min.mp3",
+  "categoria": "orari",
+  "testo": "Mancano quindici minuti alla chiusura: godetevi gli ultimi giri!"
+ },
+ {
+  "id": "chiusura_5min",
+  "file": "chiusura_5min.mp3",
+  "categoria": "orari",
+  "testo": "Ultimi cinque minuti sul ghiaccio! Preparatevi a uscire dalla pista."
+ },
+ {
+  "id": "chiusura",
+  "file": "chiusura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è chiusa! Grazie a tutti, vi aspettiamo presto!"
+ },
+ {
+  "id": "regole",
+  "file": "regole.mp3",
+  "categoria": "annunci",
+  "testo": "Per divertirci tutti in sicurezza: si pattina in un solo senso, non si corre, non si spinge e niente sgambetti. I pinguini aiutano i più piccoli: non si spingono a tutta velocità. Grazie!"
+ },
+ {
+  "id": "pausa_ghiaccio",
+  "file": "pausa_ghiaccio.mp3",
+  "categoria": "annunci",
+  "testo": "La pista chiude per qualche minuto per sistemare il ghiaccio. Torniamo subito!"
+ },
+ {
+  "id": "riapertura",
+  "file": "riapertura.mp3",
+  "categoria": "annunci",
+  "testo": "Il ghiaccio è pronto, liscio come uno specchio! La pista è di nuovo aperta!"
+ },
+ {
+  "id": "noleggio_pinguini",
+  "file": "noleggio_pinguini.mp3",
+  "categoria": "annunci",
+  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini: cinque euro per un'ora! Si pattina tenendosi a loro, e cadere diventa... quasi impossibile!"
+ },
+ {
+  "id": "auguri_natale",
+  "file": "auguri_natale.mp3",
+  "categoria": "feste",
+  "testo": "Tanti auguri di buon Natale da tutta Cairo On Ice!"
+ },
+ {
+  "id": "auguri_capodanno",
+  "file": "auguri_capodanno.mp3",
+  "categoria": "feste",
+  "testo": "Buon anno a tutti! Il nuovo anno si comincia pattinando!"
+ },
+ {
+  "id": "ultimo_giorno",
+  "file": "ultimo_giorno.mp3",
+  "categoria": "feste",
+  "testo": "Oggi è l'ultimo giorno di Cairo On Ice: grazie di cuore a tutti e arrivederci alla prossima stagione!"
+ },
+ {
+  "id": "orari_pista",
+  "file": "orari_pista.mp3",
+  "categoria": "servizi",
+  "testo": "Ecco gli orari di Cairo On Ice: dal lunedì al giovedì dalle quindici alle venti; il venerdì dalle quindici alle ventitré; il sabato, la domenica, i festivi e durante le vacanze di Natale dalle dieci e trenta alle dodici e trenta, e poi dalle quattordici e trenta alle ventitré. Vi aspettiamo!"
+ },
+ {
+  "id": "passanti_1",
+  "file": "passanti_1.mp3",
+  "categoria": "passanti",
+  "testo": "Cairo On Ice: il ghiaccio più divertente della Val Bormida! Pattini a noleggio, pinguini per i più piccoli e tanta musica, in piazza della Vittoria. Vi aspettiamo!"
+ },
+ {
+  "id": "passanti_2",
+  "file": "passanti_2.mp3",
+  "categoria": "passanti",
+  "testo": "Quest'inverno regalatevi una giornata sul ghiaccio! In piazza della Vittoria il divertimento è per tutta la famiglia, dai più piccoli ai nonni!"
+ },
+ {
+  "id": "passanti_3",
+  "file": "passanti_3.mp3",
+  "categoria": "passanti",
+  "testo": "Pattini ai piedi e via! A Cairo On Ice si scivola, si ride e ci si diverte insieme. Pattini e pinguini a noleggio, direttamente alla cassa!"
+ },
+ {
+  "id": "passanti_4",
+  "file": "passanti_4.mp3",
+  "categoria": "passanti",
+  "testo": "Avete mai visto un pinguino pattinare? Da noi sì! Con i nostri pinguini anche i più piccoli imparano a pattinare in un attimo. Cairo On Ice, in piazza della Vittoria!"
+ },
+ {
+  "id": "passanti_5",
+  "file": "passanti_5.mp3",
+  "categoria": "passanti",
+  "testo": "Il venerdì e il sabato si pattina fino alle ventitré! Una serata diversa con gli amici, sotto le luci di piazza della Vittoria. Vi aspettiamo sul ghiaccio!"
+ },
+ {
+  "id": "passanti_6",
+  "file": "passanti_6.mp3",
+  "categoria": "passanti",
+  "testo": "Luci, musica e ghiaccio: la magia dell'inverno è arrivata a Cairo Montenotte! Cairo On Ice... scivolare non è mai stato così bello!"
+ },
+ {
+  "id": "prezzi",
+  "file": "prezzi.mp3",
+  "categoria": "servizi",
+  "testo": "I prezzi di Cairo On Ice: ingresso a tempo illimitato dieci euro; un'ora sul ghiaccio otto euro, e per i bambini sotto il metro di altezza solo sei euro. Pattini a noleggio e pinguini direttamente alla cassa!"
+ },
+ {
+  "id": "pausa_pranzo",
+  "file": "pausa_pranzo.mp3",
+  "categoria": "orari",
+  "testo": "La pista chiude per la pausa pranzo! Riapriamo alle quattordici e trenta: vi aspettiamo, buon appetito!"
+ },
+ {
+  "id": "riapertura_pausa",
+  "file": "riapertura_pausa.mp3",
+  "categoria": "orari",
+  "testo": "Si riparte! La pista di Cairo On Ice è di nuovo aperta: tutti sul ghiaccio!"
+ },
+ {
+  "id": "turno_fine_0",
+  "file": "turno_fine_0.mp3",
+  "categoria": "turni",
+  "testo": "Il tuo tempo in pista è terminato. Grazie, e torna a trovarci!"
+ },
+ {
+  "id": "turno_fine_1",
+  "file": "turno_fine_1.mp3",
+  "categoria": "turni",
+  "testo": "Il tuo tempo è finito: ti aspettiamo all'uscita della pista!"
+ },
+ {
+  "id": "turno_fine_2",
+  "file": "turno_fine_2.mp3",
+  "categoria": "turni",
+  "testo": "Ultima chiamata: esci dalla pista, per favore. Grazie!"
+ },
+ {
+  "id": "jingle_richiamo",
+  "file": "jingle_richiamo.mp3",
+  "categoria": "jingle",
+  "testo": "Campanellini e carillon (richiamo pinguini)"
+ },
+ {
+  "id": "jingle_annuncio",
+  "file": "jingle_annuncio.mp3",
+  "categoria": "jingle",
+  "testo": "Motivetto da organetto (prima degli annunci)"
+ },
+ {
+  "id": "jingle_chiusura",
+  "file": "jingle_chiusura.mp3",
+  "categoria": "jingle",
+  "testo": "Carillon discendente (chiusura)"
+ },
+ {
+  "id": "ta_da",
+  "file": "ta_da.mp3",
+  "categoria": "jingle",
+  "testo": "Fanfara festosa (apertura e auguri)"
+ },
+ {
+  "id": "sonagli",
+  "file": "sonagli.mp3",
+  "categoria": "jingle",
+  "testo": "Sonagli da slitta natalizi"
+ }
+]

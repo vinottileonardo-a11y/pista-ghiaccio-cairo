@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Installa – Cairo On Ice (Mac)</title>
+  <link rel="icon" href="icone/icona-192.png">
+  <style>
+    @font-face { font-family: 'Barlow'; src: url('font/BarlowSemiCondensed-Medium.ttf') format('truetype'); font-weight: 500; }
+    @font-face { font-family: 'Barlow'; src: url('font/BarlowSemiCondensed-ExtraBold.ttf') format('truetype'); font-weight: 800; }
+    :root { --notte: #081A33; --riga: #263d61; --argento: #B9C6D3; --neve: #F3F7FA; --gh2: #9fdcf8; --ink: #04182e; --giallo: #F2C14E; --verde: #4FD1A5; }
+    * { box-sizing: border-box; } html { background: #040D1C; }
+    body { margin: 0; background: radial-gradient(120% 80% at 50% 0%, #143a6b, var(--notte) 60%, #040D1C) fixed; color: var(--neve); font: 500 20px/1.45 'Barlow', system-ui, sans-serif; }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 60px; }
+    header { display: flex; align-items: center; gap: 20px; }
+    header img { width: 120px; height: 120px; }
+    h1 { font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: 32px; margin: 0; line-height: 1.05; }
+    header p { margin: 6px 0 0; color: var(--argento); }
+    .passo { position: relative; background: linear-gradient(180deg, #12233e, #0d1b31); border-radius: 18px; padding: 18px 20px 18px 92px; margin-top: 14px; box-shadow: inset 0 0 0 1px var(--riga); }
+    .passo > * + * { margin-top: 8px; }
+    .n { position: absolute; left: 20px; top: 18px; width: 52px; height: 52px; border-radius: 50%; background: var(--gh2); color: var(--ink); font-weight: 800; font-size: 26px; display: flex; align-items: center; justify-content: center; }
+    h2 { margin: 0; font-size: 23px; font-weight: 800; }
+    p { margin: 0; }
+    .percorso { font-weight: 800; color: var(--gh2); }
+    code { display: block; background: #050d19; border: 1px solid var(--riga); border-radius: 10px; padding: 12px 14px; font-size: 16px; word-break: break-all; user-select: all; color: #fff; }
+    .attenzione { background: rgba(242,193,78,.12); box-shadow: inset 0 0 0 1px var(--giallo); border-radius: 14px; padding: 12px 16px; margin-top: 14px; }
+    small { color: var(--argento); }
+  </style>
+  <style> button.copia { margin-top: 8px; font: 800 18px 'Barlow', system-ui; padding: 10px 18px; border-radius: 12px; border: 0; background: var(--gh2); color: var(--ink); cursor: pointer; } </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo/logo.svg" alt="">
+    <div>
+      <h1>Cairo On Ice – installazione sul Mac</h1>
+      <p>Per il MacBook della cassa. Circa 10 minuti, una volta sola. Prova gratuita di 7 giorni.</p>
+    </div>
+  </header>
+
+  <section class="passo"><span class="n">1</span>
+    <h2>Apri l'app con Google Chrome</h2>
+    <p>Sul Mac serve <b>Google Chrome</b> (con Safari Spotify non si comanda). Se non c'è, scaricalo da <span class="percorso">google.com/chrome</span>.</p>
+    <p>In Chrome apri questo indirizzo:</p>
+    <code>https://vinottileonardo-a11y.github.io/pista-ghiaccio-cairo/</code>
+  </section>
+
+  <section class="passo"><span class="n">2</span>
+    <h2>Installala come app</h2>
+    <p>In Chrome, a destra nella barra dell'indirizzo, clicca l'icona <b>Installa</b> (uno schermo con la freccia) → <b>Installa</b>.</p>
+    <p><small>Se non la vedi: menu <b>⋮</b> → <b>Trasmetti, salva e condividi</b> → <b>Installa pagina come app…</b></small></p>
+    <p>Si apre in una finestra sua: clic destro sull'icona nel Dock → <b>Opzioni</b> → <b>Mantieni nel Dock</b> (e, se vuoi, <b>Apri al login</b>).</p>
+  </section>
+
+  <section class="passo"><span class="n">3</span>
+    <h2>Spotify automatico (abbassa la musica durante gli annunci)</h2>
+    <p>Installa e apri <b>Spotify</b> (serve Premium). Poi apri il <b>Terminale</b>: premi <b>⌘ + Spazio</b>, scrivi <span class="percorso">Terminale</span> e premi Invio.</p>
+    <p>Copia questo comando, incollalo nel Terminale (<b>⌘ + V</b>) e premi <b>Invio</b>:</p>
+    <code id="cmd">curl -fsSL https://vinottileonardo-a11y.github.io/pista-ghiaccio-cairo/mac/installa | bash</code>
+    <button class="copia" onclick="navigator.clipboard.writeText(document.getElementById('cmd').textContent).then(()=>this.textContent='✓ Copiato')">Copia il comando</button>
+    <p>Se compare <b>"perl" vuole controllare "Spotify"</b> clicca <b>OK</b>. Alla fine deve scrivere <b>OK: servizio acceso</b>. Riparte da solo a ogni accensione del Mac.</p>
+    <p>Nell'app, la prima volta che parla, Chrome può chiedere di <b>accedere ad altre app e servizi su questo dispositivo</b>: clicca <b>Consenti</b>.</p>
+    <p><small>Durante gli annunci Spotify scende al 25% e poi torna com'era; se non si può abbassare, va in pausa e riparte da solo. Funziona anche senza internet (scarica le playlist in Spotify per sicurezza).</small></p>
+  </section>
+
+  <section class="passo"><span class="n">4</span>
+    <h2>Il Mac non deve andare in stop</h2>
+    <p>Tieni il Mac <b>attaccato alla corrente</b>.</p>
+    <p><span class="percorso">Impostazioni di Sistema → Batteria → Opzioni…</span> → attiva <b>Evita lo stop automatico quando lo schermo è spento</b> (con alimentatore).</p>
+    <p><span class="percorso">Impostazioni di Sistema → Blocco schermo</span> → <b>Disattiva il monitor quando inattivo, con alimentatore: Mai</b>.</p>
+    <p><small>Mentre l'app è aperta lo schermo resta acceso da solo; queste impostazioni servono se la chiudi per sbaglio.</small></p>
+  </section>
+
+  <section class="passo"><span class="n">5</span>
+    <h2>Si parte</h2>
+    <p>Apri l'app e tocca <b>AVVIA GIORNATA</b>: parte l'audio degli annunci. Collega le casse della pista al Mac (cavo o Bluetooth).</p>
+    <p>In <span class="percorso">Impostazioni</span> controlla prezzi e orari. Nella pagina <span class="percorso">Annunci</span> il riquadro verde Spotify deve dire <b>"Spotify sta suonando"</b>.</p>
+  </section>
+
+  <div class="attenzione">
+    <b>Prova di 7 giorni</b> dal primo avvio. Per continuare: <span class="percorso">Impostazioni → Licenza</span> → <b>Manda a Leonardo</b> il codice del computer, e ti arriva il codice per tutta la stagione.
+  </div>
+</main>
+</body>
+</html>
