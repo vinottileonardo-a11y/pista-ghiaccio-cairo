@@ -2304,16 +2304,10 @@
   "testo": "Per divertirci tutti in sicurezza: si pattina in un solo senso, non si corre, non si spinge e niente sgambetti. I pinguini aiutano i più piccoli: non si spingono a tutta velocità. Grazie!"
  },
  {
-  "id": "pausa_ghiaccio",
-  "file": "pausa_ghiaccio.mp3",
+  "id": "pulizia_pista",
+  "file": "pulizia_pista.mp3",
   "categoria": "annunci",
-  "testo": "La pista chiude per qualche minuto per sistemare il ghiaccio. Torniamo subito!"
- },
- {
-  "id": "riapertura",
-  "file": "riapertura.mp3",
-  "categoria": "annunci",
-  "testo": "Il ghiaccio è pronto, liscio come uno specchio! La pista è di nuovo aperta!"
+  "testo": "Attenzione, attenzione! Tra pochi istanti la pista verrà pulita. Fate attenzione alla pala: lasciate passare chi pulisce e pattinate con prudenza. Grazie a tutti!"
  },
  {
   "id": "noleggio_pinguini",
